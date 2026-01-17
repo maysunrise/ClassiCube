@@ -17,6 +17,7 @@
 /* TODO: Refactor maybe to not rely on checking WinInfo.Handle != NULL */
 #include "Window.h"
 #endif
+struct SoundArray customSounds;
 
 int Audio_SoundsVolume, Audio_MusicVolume;
 
