@@ -5,6 +5,7 @@
    Copyright 2014-2025 ClassiCube | Licensed under BSD-3
 */
 CC_BEGIN_HEADER
+struct Stream;
 
 struct IGameComponent;
 extern struct IGameComponent Audio_Component; 
