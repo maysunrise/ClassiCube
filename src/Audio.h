@@ -5,6 +5,7 @@
    Copyright 2014-2025 ClassiCube | Licensed under BSD-3
 */
 CC_BEGIN_HEADER
+struct Stream;
 
 struct IGameComponent;
 extern struct IGameComponent Audio_Component; 
@@ -146,7 +147,8 @@ extern struct Soundboard digBoard, stepBoard;
 void Sounds_LoadDefault(void);
 
 
-struct SoundArray customSounds;
+extern struct SoundArray customSounds;
+
 void SoundArray_Load(const cc_string* file, struct Stream* stream);
 
 CC_END_HEADER
